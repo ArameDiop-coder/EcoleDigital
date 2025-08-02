@@ -1,0 +1,253 @@
+
+/*      INDEX.HTML/ACCEUIL appliquer une police generake,enlever les 
+marges et ajouter une couleur de la fond */
+body{ 
+    font-family:'Arial',sans-serif;
+    margin:0;
+    padding:0;
+     background-color:#f9fafe     /*   couleur claire de fond */
+
+}
+
+/* styliser la barre de navigation(nav) */
+nav{
+   display:flex;   /* Met les elements du nav sur une meme ligne */
+    justify-content:space-between;   /* Espace entre le logo et le menu */
+    padding:1em 2em;   /*Espace interieur(haut/bas et gauche/droite    */
+    background-color: white;   
+    align-items: center;   /*  Aligner verticalement les elements  */
+}
+
+ /* Enlever les puces de la liste et mettre les liens sur une ligne    */
+nav ul{
+    display:flex;   /*  affiche les elements en lignes     */
+    gap:1em;   /*   espace entre chaque elements de menu  */
+    list-style:none;  /*  enleve les puces   */
+    }
+
+ /*  Styliser tous les liens de navigations  */
+nav a{
+    text-decoration:none;   /* enleve le soulignement   */
+    color:#000;   /*  Text noir  */
+    font-weight:bold;   /* Text en gras    */
+        }
+
+ /* styliser les boutons (connexions/inscriptions)   */
+.auths a{
+            text-decoration:none ;/*  */
+            font-weight:500;/*rend le texte un peu plus grais   */
+            padding:8px 16px;/* ajoute de l'espace à l'interieur du bonton */
+            border-radius:20px;/* arrondis les coins du boutons  */
+            transition:background-color 0.3s,color 0.3s ease;/*crèe une transition douce au survol  */
+            margin-right:10px;/*ajoute de l'espace apres chaque bouton  */
+}
+ /* Premier boutons : se connecter--> font violet et texte blanc   */
+.auths.login{
+      background-color: #6c63ff; 
+      color: #ffffff;
+      border:1px solid  #ffffff 
+} 
+/* deuxieme bouton :s'inscrire  */
+.auths.register{
+        color :#000 ;
+        background:#ffffff ;
+        border:1px solid  #000
+}
+
+.hero{
+        display:flex; /* images +texte cote à cote    */
+        align-items:center; /* Alignement vertical   */
+        justify-content:space-between; /*   Texte à gauche image à droite  */
+        padding:3em 5em; /* Espace autour    */
+        }
+
+ /* titre dans le bloc texte de la page d'acceuil   */
+.hero-text{
+            font-size:2.5em; /*  Taille du titre   */
+            color: #1e1e1e; /*  gris foncè  */
+        }
+
+ /*  Bouton dans le section hero"commencer"  */
+.btn{
+    display:online-block; /*  permert à l'element d'etre sur un meme ligne  */
+    margin: top 1em; /*    */
+    background-color:#6c63ff; 
+    color:white; 
+    border-radius:8px; 
+    text-decoration:none; /*Pas de soulignement    */
+       }
+
+ /*  Section des petites icones en bas(ex:livre ;vidèo,ect  */
+.features{
+            display:flex; 
+            justify-content:space-around; /*  Rèpartir les icones de facons ègale  */
+            background-color:white; 
+            padding:2em 0; /*Espace haut et bas    */
+        }
+
+ /* Chaque petit bloc (icones +texte)   */
+.feature{
+            text-align:center; /*  centrer le contenu  */
+            max-width:200px; /* Largeur maximum du bloc   */
+}
+
+
+
+
+/* INSCRIPTION.HTML    conteneur formulaire  */
+form{
+     max-width: 500px;/* gris claire  */
+    margin:50px;
+    padding:20px;
+    background-color:#f4f5fa;
+    border-radius: 8px;
+   box-shadow:0 4px 10px rgba(0,0,0,0.1);   /* ombre legere  */
+    font-family:'arial', sans-serif;
+}
+
+/* titre h3 */
+h3{
+    text-align:center;
+    font-size:24px;
+    color:#222;
+    margin-bottom: 20px;
+}
+
+/* libellès (nom;email )*/
+form label{
+            position:relative;
+           display:block;
+           margin: bottom 5px;
+           font-weight:bold;
+           color:#333;
+}
+/* champs de saisie */
+form input[type="text"]
+form input[type="email"]
+form input[type="password"]{
+                            width:100%;
+                            padding:12px;
+                            margin-bottom:16px;
+                            border:1 solid #ccc;
+                            border-radius:  8px;
+                            background-color: #99ccff;
+                            color:#333;
+                            font-size:16px;
+}
+
+/* bouton de soumission */
+form input[ typt="subit"]{
+                        width:100%;
+                        padding:12px;
+                        background-color: #6c63ff;
+                        color:white;
+                        font-size:16px;
+                        font-weight:bold;
+                        border:none;
+                        border-radius:30px;
+                        cursor:pointer;
+                        transition:background-color 0.3s ease;
+}
+form input [ type="submit"]:hover {
+    background-color :#6c63ff;
+}
+
+/* text sous le bouton */
+form + p{
+        text-align:center ;
+        margin-top:15px;
+        font-size:14px;
+        color:#555;
+}
+
+form + p a{
+                color:#6c63ff;
+                text-decoration:none;
+                font-weight:bold;
+}
+
+form + p a:hover{
+                text-decoration:underline
+}
+
+
+
+
+
+
+
+/* connexion.html */
+body{
+    font-family:'arial',sans-serif;
+    margin:0;
+    padding:0;
+    background:#f9fafe;
+}
+
+ nav{
+    display:flex;
+    justity-content:space-between;
+    padding:1em 2em ;
+    background-color: white ;
+    align-center:center;
+}
+
+
+.connexion-container{
+                    margin-top:80px ;  /*decalage vers le bas depuis le haut de la page  */
+                    width:100%;  /*largeur maximale */
+                     max-width:400px;/*empeche le boite d'etre trop large sur grand ècran */
+                    padding:2rem; /* espacement interieur */
+                    text-align:center;
+}
+
+.connexion-container h2{
+                        font-size:28px;
+                         margin-bottom: 1.5rem;/* Espace sous le titre */
+}
+
+.form-connexion input[ type="email"]
+.form-coonexion input[ type="password"]{
+                                        width:100%;
+                                        padding:50rem; /*hauteur du champs (haut/haut) */
+                                         margin-bottom:1rem;/* espace entre les champs */
+                                        border-radius:8px;
+                                        border:1ox solid#ccc;
+                                        font-size:3rem;
+}
+
+.checkbox-group input{
+                    margin-right:0.5rem;
+}
+
+.form-connexion  button{
+                        width:100%;
+                        padding:1rem;
+                        border-radius:50px;
+                        background-color:#6c63ff;
+                        color:white;
+                        font-size:1rem;
+                        cursor:pointer;
+                        transition:0.3s;
+}
+
+.form-connexion button :hover{
+                            background-color:#6c63ff;
+}
+
+.liens-secondaires{
+                    margin-top:1.5rem;
+}
+.liens-secondaires a{
+                    color:#6c63ff;
+                    font-size:0.95rem;
+                    text-decoration:none;
+}
+
+.liens-secondaires a:hover{
+                        text-decoration:underline;
+}
+
+
+
+
